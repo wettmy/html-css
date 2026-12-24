@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore — Магазин техники</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image/favicon.png">
+</head>
+<body>
+
+    <!-- ШАПКА САЙТА -->
+    <header class="header">
+        <div class="header-top">
+
+            <a href="#" class="logo">
+                <img src="image/logo.png" alt="TechStore">
+                Tech<span>Store</span>
+            </a>
+
+            <div class="search">
+                <input type="text" placeholder="Поиск товаров...">
+                <button>⌕</button>
+            </div>
+
+            <div class="header-buttons">
+
+                <a href="#catalog" class="icon-link cart">
+                    <img src="image/shopping.png" alt="Корзина">
+                    <span>Корзина</span>
+                </a>
+                <a href="#" class="login">Войти</a>
+            </div>
+
+        </div>
+
+        <!-- НАВИГАЦИЯ -->
+        <nav class="navigation">
+            <a href="#">Главная</a>
+            <a href="#catalog">Каталог</a>
+            <a href="#sales">Акции</a>
+            <a href="#about">О нас</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+
+    <!-- ГЛАВНЫЙ БАННЕР -->
+    <main>
+
+        <section class="hero" id="sales">
+
+            <div class="hero-content">
+                <span class="hero-label">НОВОЕ ПОКОЛЕНИЕ ТЕХНИКИ</span>
+
+                <h1>
+                    Технологии<br>
+                    для твоей <span>жизни.</span>
+                </h1>
+
+                <p>
+                    Всё для работы, игр и творчества.
+                    Собери свою идеальную технику вместе с TechStore.
+                </p>
+
+                <a href="#catalog" class="hero-button">
+                    Перейти в каталог →
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=1000&q=85"
+                     alt="Современный ноутбук">
+            </div>
+
+        </section>
+
+
+        <!-- КАТАЛОГ -->
+        <section class="catalog" id="catalog">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">НАШ АССОРТИМЕНТ</span>
+                    <h2>Популярные товары</h2>
+                </div>
+
+                <a href="#catalog" class="all-products">
+                    Смотреть всё →
+                </a>
+            </div>
+
+
+            <div class="products">
+
+                <!-- ТОВАР 1 -->
+                <article class="product-card">
+
+                    <span class="badge sale">SALE</span>
+
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=700&q=85"
+                             alt="Видеокарта">
+                    </div>
+
+                    <div class="product-info">
+                        <span class="category">Видеокарты</span>
+
+                        <h3>GeForce RTX 4070</h3>
+
+                        <p>
+                            Мощная видеокарта для игр,
+                            графики и современных приложений.
+                        </p>
+
+                        <div class="price">
+                            <span class="old-price">89 990 ₽</span>
+                            <strong>74 990 ₽</strong>
+                        </div>
+
+                        <button class="buy-button">
+                            🛒 В корзину
+                        </button>
+                    </div>
+
+                </article>
+
+
+                <!-- ТОВАР 2 -->
+                <article class="product-card">
+
+                    <span class="badge hit">ХИТ</span>
+
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=85"
+                             alt="Игровая клавиатура">
+                    </div>
+
+                    <div class="product-info">
+                        <span class="category">Клавиатуры</span>
+
+                        <h3>HyperX Alloy</h3>
+
+                        <p>
+                            Механическая клавиатура
+                            с подсветкой и быстрым откликом.
+                        </p>
+
+                        <div class="price">
+                            <span class="old-price">12 990 ₽</span>
+                            <strong>9 490 ₽</strong>
+                        </div>
+
+                        <button class="buy-button">
+                            В корзину
+                        </button>
+                    </div>
+
+                </article>
+
+
+                <!-- ТОВАР 3 -->
+                <article class="product-card">
+
+                    <span class="badge hit">ХИТ</span>
+
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=700&q=85"
+                             alt="Игровая мышь">
+                    </div>
+
+                    <div class="product-info">
+                        <span class="category">Мыши</span>
+
+                        <h3>Logitech G502</h3>
+
+                        <p>
+                            Эргономичная игровая мышь
+                            с высокой точностью сенсора.
+                        </p>
+
+                        <div class="price">
+                            <span class="old-price">8 990 ₽</span>
+                            <strong>6 490 ₽</strong>
+                        </div>
+
+                        <button class="buy-button">
+                            В корзину
+                        </button>
+                    </div>
+
+                </article>
+
+
+                <!-- ТОВАР 4 -->
+                <article class="product-card">
+
+                    <span class="badge sale">SALE</span>
+
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=700&q=85"
+                             alt="Игровой монитор">
+                    </div>
+
+                    <div class="product-info">
+                        <span class="category">Мониторы</span>
+
+                        <h3>Gaming Monitor 144Hz</h3>
+
+                        <p>
+                            Плавное изображение,
+                            яркие цвета и комфорт в играх.
+                        </p>
+
+                        <div class="price">
+                            <span class="old-price">24 990 ₽</span>
+                            <strong>19 990 ₽</strong>
+                        </div>
+
+                        <button class="buy-button">
+                            В корзину
+                        </button>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ПРЕИМУЩЕСТВА -->
+        <section class="advantages">
+
+            <div class="advantage">
+                <span class="advantage-icon">
+                    <img class="icon-link" src="image/delivery.png" alt="Доставка">
+                </span>
+                <div>
+                    <h3>Быстрая доставка</h3>
+                    <p>Доставим заказ в кратчайшие сроки</p>
+                </div>
+            </div>
+
+            <div class="advantage">
+                <span class="advantage-icon">
+                    <img class="icon-link" src="image/quality.png" alt="Гарантия">
+                </span>
+                <div>
+                    <h3>Гарантия качества</h3>
+                    <p>Официальная гарантия на товары</p>
+                </div>
+            </div>
+
+            <div class="advantage">
+                <span class="advantage-icon">
+                    <img class="icon-link" src="image/cart.png" alt="Оплата">
+                </span>
+                <div>
+                    <h3>Удобная оплата</h3>
+                    <p>Различные способы оплаты заказа</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer" id="contacts">
+
+        <div class="footer-content">
+
+            <div class="footer-about" id="about">
+
+                <a href="#" class="logo">
+                    <img src="image/logo.png" alt="TechStore">
+                    Tech<span>Store</span>
+                </a>
+
+                <p>
+                    Магазин современной компьютерной техники,
+                    игровых устройств и аксессуаров.
+                    Технологии, которые делают жизнь лучше.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Навигация</h3>
+
+                <a href="#">Главная</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#sales">Акции</a>
+                <a href="#about">О нас</a>
+
+            </div>
+
+
+            <div class="footer-contacts">
+
+                <h3>Контакты</h3>
+
+                <p> +7 (999) 756-42-67</p>
+                <p> info@mail.ru</p>
+                <p> Москва, Россия</p>
+
+            </div>
+
+
+            <div class="footer-social">
+
+                <h3>Мы в соцсетях</h3>
+
+                <a href="#">Telegram</a>
+                <a href="#">VK</a>
+                <a href="#">YouTube</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TechStore. Все права защищены.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
